@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register as a Client | EcoBin Hygiene — New Client Onboarding</title>
+  <meta name="description" content="Register as a new EcoBin Hygiene client. Book your regular wheelie bin cleaning service online in minutes. R35 per bin per week, no lock-in." />
+  <link rel="canonical" href="https://www.ecobinhygiene.co.za/register.html" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <style>
+    .register-wrap {
+      max-width: 760px;
+      margin-inline: auto;
+      padding-inline: var(--sp-8);
+      padding-bottom: var(--sp-24);
+    }
+    .tc-title { font-weight: 700; font-size: var(--fs-sm); color: var(--c-text); margin: var(--sp-4) 0 var(--sp-2); font-family: var(--font-body); }
+    .tc-title:first-child { margin-top: 0; }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="nav transparent" id="mainNav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="EcoBin Hygiene Home">
+      <img src="images/logo.png" alt="EcoBin Hygiene" onerror="this.style.display='none'" />
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">EcoBin</span>
+        <span class="nav-logo-sub">Hygiene</span>
+      </div>
+    </a>
+    <div class="nav-links" role="menubar">
+      <a href="index.html"    class="nav-link" role="menuitem">Home</a>
+      <a href="services.html" class="nav-link" role="menuitem">Services</a>
+      <a href="about.html"    class="nav-link" role="menuitem">Why EcoBin</a>
+      <a href="index.html#how-it-works" class="nav-link" role="menuitem">How It Works</a>
+      <a href="contact.html"  class="nav-link" role="menuitem">Contact</a>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Book a Clean</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="mobileNav">
+  <a href="index.html"    class="nav-link">Home</a>
+  <a href="services.html" class="nav-link">Services</a>
+  <a href="about.html"    class="nav-link">Why EcoBin</a>
+  <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+  <a href="contact.html"  class="nav-link">Contact</a>
+  <a href="contact.html"  class="btn btn-primary">Book a Clean</a>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section class="register-hero">
+    <div class="container">
+      <div class="section-label dark" style="justify-content:center; animation: fadeIn 0.6s 0.1s both;">New Client Registration</div>
+      <h1 style="margin-bottom:var(--sp-4); animation: fadeIn 0.6s 0.2s both;">Register in minutes.</h1>
+      <p class="lead" style="animation: fadeIn 0.6s 0.3s both;">
+        Start your weekly bin cleaning service today. Complete all 6 steps below — takes less than 3 minutes.
+      </p>
+      <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:var(--sp-4); margin-top:var(--sp-6); animation: fadeIn 0.6s 0.4s both;">
+        <span style="display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-sm);color:var(--c-text-light);">
+          <i class="fa-solid fa-check" style="color:var(--c-fresh);"></i> R35/bin/week — all inclusive
+        </span>
+        <span style="display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-sm);color:var(--c-text-light);">
+          <i class="fa-solid fa-check" style="color:var(--c-fresh);"></i> No lock-in contracts
+        </span>
+        <span style="display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-sm);color:var(--c-text-light);">
+          <i class="fa-solid fa-check" style="color:var(--c-fresh);"></i> Cancel anytime
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <div class="register-wrap">
+
+    <!-- PROGRESS TRACKER -->
+    <div class="progress-tracker" id="progressTracker" aria-label="Registration progress">
+      <div class="prog-step active" id="prog-1">
+        <div class="prog-num">1</div>
+        <div class="prog-label">Your Details</div>
+      </div>
+      <div class="prog-step" id="prog-2">
+        <div class="prog-num">2</div>
+        <div class="prog-label">Address</div>
+      </div>
+      <div class="prog-step" id="prog-3">
+        <div class="prog-num">3</div>
+        <div class="prog-label">Service</div>
+      </div>
+      <div class="prog-step" id="prog-4">
+        <div class="prog-num">4</div>
+        <div class="prog-label">Schedule</div>
+      </div>
+      <div class="prog-step" id="prog-5">
+        <div class="prog-num">5</div>
+        <div class="prog-label">Contract</div>
+      </div>
+      <div class="prog-step" id="prog-6">
+        <div class="prog-num">6</div>
+        <div class="prog-label">Confirm</div>
+      </div>
+    </div>
+
+    <!-- FORM WRAPPER -->
+    <div class="register-form-wrapper">
+
+      <!-- SUCCESS STATE (hidden until submit) -->
+      <div class="register-success" id="registerSuccess">
+        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+        <h2 style="margin-bottom:var(--sp-4);">Registration submitted!</h2>
+        <p class="lead" style="margin-bottom:var(--sp-6);">Thank you for registering with EcoBin Hygiene. We'll review your details and be in touch within 1 business day to confirm your schedule.</p>
+        <p style="margin-bottom:var(--sp-8);">For immediate assistance, WhatsApp us on <a href="https://wa.me/27795159047" target="_blank" rel="noopener" style="color:var(--c-primary);font-weight:700;">079 515 9047</a>.</p>
+        <a href="index.html" class="btn btn-secondary">Return to Homepage</a>
+      </div>
+
+      <form id="registerForm" novalidate>
+
+        <!-- ══════════════════════════════════════
+             STEP 1 — YOUR DETAILS
+             ══════════════════════════════════════ -->
+        <div class="form-step active" id="step-1">
+          <div class="step-card">
+            <div class="step-card-title">Your Details</div>
+            <div class="step-card-subtitle">We need these to set up your account and contact you about your service.</div>
+
+            <div class="form-row" style="margin-bottom:var(--sp-5);">
+              <div class="form-group">
+                <label class="form-label" for="s1_first_name">First Name <span class="req">*</span></label>
+                <input class="form-input" type="text" id="s1_first_name" name="first_name" placeholder="e.g. Sarah" required />
+                <span class="form-error">Please enter your first name.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="s1_last_name">Last Name <span class="req">*</span></label>
+                <input class="form-input" type="text" id="s1_last_name" name="last_name" placeholder="e.g. Mokoena" required />
+                <span class="form-error">Please enter your last name.</span>
+              </div>
+            </div>
+
+            <div class="form-row" style="margin-bottom:var(--sp-5);">
+              <div class="form-group">
+                <label class="form-label" for="s1_email">Email Address <span class="req">*</span></label>
+                <input class="form-input" type="email" id="s1_email" name="email" placeholder="you@example.com" required />
+                <span class="form-error">Please enter a valid email address.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="s1_mobile">Mobile / WhatsApp <span class="req">*</span></label>
+                <input class="form-input" type="tel" id="s1_mobile" name="mobile" placeholder="e.g. 079 555 0000" required />
+                <span class="form-error">Please enter your mobile number.</span>
+              </div>
+            </div>
+
+            <div class="form-row" style="margin-bottom:var(--sp-5);">
+              <div class="form-group">
+                <label class="form-label" for="s1_landline">Landline <span style="color:var(--c-grey-400);font-weight:400;">(optional)</span></label>
+                <input class="form-input" type="tel" id="s1_landline" name="landline" placeholder="e.g. 021 555 0000" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="s1_id">ID / Passport Number <span style="color:var(--c-grey-400);font-weight:400;">(optional)</span></label>
+                <input class="form-input" type="text" id="s1_id" name="id_number" placeholder="For debit order setup only" />
+                <span class="form-hint">Only required for debit order payment.</span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="step-nav">
+            <div class="step-nav-left">
+              <span style="font-size:var(--fs-sm); color:var(--c-text-light);">Step 1 of 6</span>
+            </div>
+            <div class="step-nav-right">
+              <button type="button" class="btn btn-primary btn-lg" data-next>
+                Continue <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══════════════════════════════════════
+             STEP 2 — SERVICE ADDRESS
+             ══════════════════════════════════════ -->
+        <div class="form-step" id="step-2">
+          <div class="step-card">
+            <div class="step-card-title">Service Address</div>
+            <div class="step-card-subtitle">Where should we clean your bins? This is the address we'll collect from each week.</div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-5);">
+              <label class="form-label" for="s2_addr1">Address Line 1 <span class="req">*</span></label>
+              <input class="form-input" type="text" id="s2_addr1" name="address_line1" placeholder="Street number &amp; name" required />
+              <span class="form-error">Please enter your street address.</span>
+            </div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-5);">
+              <label class="form-label" for="s2_addr2">Address Line 2 <span style="color:var(--c-grey-400);font-weight:400;">(optional)</span></label>
+              <input class="form-input" type="text" id="s2_addr2" name="address_line2" placeholder="Unit, complex, estate name" />
+            </div>
+
+            <div class="form-row" style="margin-bottom:var(--sp-5);">
+              <div class="form-group">
+                <label class="form-label" for="s2_suburb">Suburb <span class="req">*</span></label>
+                <input class="form-input" type="text" id="s2_suburb" name="suburb" placeholder="e.g. Sandton" required />
+                <span class="form-error">Please enter your suburb.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="s2_city">City <span class="req">*</span></label>
+                <input class="form-input" type="text" id="s2_city" name="city" placeholder="e.g. Johannesburg" required />
+                <span class="form-error">Please enter your city.</span>
+              </div>
+            </div>
+
+            <div class="form-row" style="margin-bottom:var(--sp-5);">
+              <div class="form-group">
+                <label class="form-label" for="s2_province">Province <span class="req">*</span></label>
+                <div class="form-select-wrap">
+                  <select class="form-select" id="s2_province" name="province" required>
+                    <option value="" disabled selected>Select province…</option>
+                    <option>Gauteng</option>
+                    <option>Western Cape</option>
+                    <option>Eastern Cape</option>
+                    <option>KwaZulu-Natal</option>
+                    <option>Limpopo</option>
+                    <option>Mpumalanga</option>
+                    <option>North West</option>
+                    <option>Northern Cape</option>
+                    <option>Free State</option>
+                  </select>
+                </div>
+                <span class="form-error">Please select your province.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="s2_postal">Postal Code</label>
+                <input class="form-input" type="text" id="s2_postal" name="postal_code" placeholder="e.g. 2196" inputmode="numeric" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="s2_gate">Access / Gate Code <span style="color:var(--c-grey-400);font-weight:400;">(optional)</span></label>
+              <input class="form-input" type="text" id="s2_gate" name="access_code" placeholder="e.g. Gate code #1234 — buzz on arrival" />
+              <span class="form-hint">Required if we need a code or intercom to access the bin.</span>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <div class="step-nav-left">
+              <button type="button" class="btn btn-outline" data-prev>
+                <i class="fa-solid fa-arrow-left"></i> Back
+              </button>
+              <span style="font-size:var(--fs-sm); color:var(--c-text-light);">Step 2 of 6</span>
+            </div>
+            <div class="step-nav-right">
+              <button type="button" class="btn btn-primary btn-lg" data-next>
+                Continue <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══════════════════════════════════════
+             STEP 3 — SERVICE SELECTION
+             ══════════════════════════════════════ -->
+        <div class="form-step" id="step-3">
+          <div class="step-card">
+            <div class="step-card-title">Service Selection</div>
+            <div class="step-card-subtitle">Tell us what type of service you need and how many bins to clean.</div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-8);">
+              <label class="form-label" style="margin-bottom:var(--sp-4);">Service Type <span class="req">*</span></label>
+              <div class="radio-card-group">
+                <label class="radio-card selected">
+                  <input type="radio" name="service_type" value="residential" checked />
+                  <div class="radio-card-icon"><i class="fa-solid fa-house"></i></div>
+                  <div class="radio-card-label">Residential</div>
+                  <div class="radio-card-sub">Home / household</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service_type" value="estate" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-building"></i></div>
+                  <div class="radio-card-label">Estate</div>
+                  <div class="radio-card-sub">Complex / HOA</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="service_type" value="commercial" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-warehouse"></i></div>
+                  <div class="radio-card-label">Commercial</div>
+                  <div class="radio-card-sub">Business / office</div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-row" style="margin-bottom:var(--sp-5);">
+              <div class="form-group">
+                <label class="form-label" for="s3_num_bins">Number of Bins <span class="req">*</span></label>
+                <div class="form-select-wrap">
+                  <select class="form-select" id="s3_num_bins" name="num_bins" required>
+                    <option value="" disabled selected>Select…</option>
+                    <option value="1">1 bin</option>
+                    <option value="2">2 bins</option>
+                    <option value="3">3 bins</option>
+                    <option value="4">4 bins</option>
+                    <option value="5-10">5 – 10 bins (estate/commercial)</option>
+                    <option value="11-50">11 – 50 bins</option>
+                    <option value="51+">51+ bins (custom quote)</option>
+                  </select>
+                </div>
+                <span class="form-error">Please select the number of bins.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="s3_bin_size">Bin Size</label>
+                <div class="form-select-wrap">
+                  <select class="form-select" id="s3_bin_size" name="bin_size">
+                    <option value="" disabled selected>Select…</option>
+                    <option value="120L">120L (standard)</option>
+                    <option value="240L">240L (large)</option>
+                    <option value="660L">660L (commercial)</option>
+                    <option value="1100L">1100L (commercial)</option>
+                    <option value="mixed">Mixed sizes</option>
+                    <option value="unknown">Not sure</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-5);">
+              <label class="form-label" style="margin-bottom:var(--sp-4);">Cleaning Frequency</label>
+              <div class="radio-card-group">
+                <label class="radio-card selected">
+                  <input type="radio" name="frequency" value="weekly" checked />
+                  <div class="radio-card-icon"><i class="fa-solid fa-rotate"></i></div>
+                  <div class="radio-card-label">Weekly</div>
+                  <div class="radio-card-sub">Every week</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="frequency" value="fortnightly" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                  <div class="radio-card-label">Fortnightly</div>
+                  <div class="radio-card-sub">Every 2 weeks</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="frequency" value="adhoc" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-calendar-plus"></i></div>
+                  <div class="radio-card-label">Ad-hoc</div>
+                  <div class="radio-card-sub">As needed</div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="s3_addons">Additional Services</label>
+              <div class="check-group">
+                <label class="check-item">
+                  <input type="checkbox" name="addon_deep" value="deep_sanitise" />
+                  <span class="check-box"></span>
+                  <span class="check-label">Deep Sanitising Treatment (first clean)</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" name="addon_pest" value="pest_control" />
+                  <span class="check-box"></span>
+                  <span class="check-label">Pest &amp; Bacteria Control (fly larvae / rodent deterrent)</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" name="addon_liner" value="premium_liner" checked />
+                  <span class="check-box"></span>
+                  <span class="check-label">Bin liners with every clean (included in R35)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <div class="step-nav-left">
+              <button type="button" class="btn btn-outline" data-prev>
+                <i class="fa-solid fa-arrow-left"></i> Back
+              </button>
+              <span style="font-size:var(--fs-sm); color:var(--c-text-light);">Step 3 of 6</span>
+            </div>
+            <div class="step-nav-right">
+              <button type="button" class="btn btn-primary btn-lg" data-next>
+                Continue <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══════════════════════════════════════
+             STEP 4 — SCHEDULE
+             ══════════════════════════════════════ -->
+        <div class="form-step" id="step-4">
+          <div class="step-card">
+            <div class="step-card-title">Schedule</div>
+            <div class="step-card-subtitle">Pick your preferred collection day and any scheduling notes.</div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-8);">
+              <label class="form-label" style="margin-bottom:var(--sp-4);">Preferred Collection Day <span class="req">*</span></label>
+              <div class="day-selector">
+                <button type="button" class="day-btn" data-day="Monday">Mon</button>
+                <button type="button" class="day-btn" data-day="Tuesday">Tue</button>
+                <button type="button" class="day-btn" data-day="Wednesday">Wed</button>
+                <button type="button" class="day-btn" data-day="Thursday">Thu</button>
+                <button type="button" class="day-btn" data-day="Friday">Fri</button>
+                <button type="button" class="day-btn" data-day="Saturday">Sat</button>
+              </div>
+              <input type="hidden" name="preferred_day" id="preferred_day_input" />
+              <span class="form-hint" style="margin-top:var(--sp-3);">We recommend selecting the day your municipality collects waste so bins are cleaned just after emptying.</span>
+            </div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-5);">
+              <label class="form-label" for="s4_start_date">Preferred Start Date</label>
+              <input class="form-input" type="date" id="s4_start_date" name="start_date" />
+              <span class="form-hint">Leave blank and we'll contact you to arrange.</span>
+            </div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-5);">
+              <label class="form-label" for="s4_municipality">Municipality / Waste Collection Day</label>
+              <input class="form-input" type="text" id="s4_municipality" name="municipality" placeholder="e.g. City of Joburg — Monday refuse collection" />
+              <span class="form-hint">Helps us align our cleaning with your waste pickup day.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="s4_notes">Special Instructions <span style="color:var(--c-grey-400);font-weight:400;">(optional)</span></label>
+              <textarea class="form-textarea" id="s4_notes" name="notes" style="min-height:90px;" placeholder="e.g. Please return bins to the left side of the driveway. Call before arriving."></textarea>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <div class="step-nav-left">
+              <button type="button" class="btn btn-outline" data-prev>
+                <i class="fa-solid fa-arrow-left"></i> Back
+              </button>
+              <span style="font-size:var(--fs-sm); color:var(--c-text-light);">Step 4 of 6</span>
+            </div>
+            <div class="step-nav-right">
+              <button type="button" class="btn btn-primary btn-lg" data-next>
+                Continue <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══════════════════════════════════════
+             STEP 5 — CONTRACT & PAYMENT
+             ══════════════════════════════════════ -->
+        <div class="form-step" id="step-5">
+          <div class="step-card">
+            <div class="step-card-title">Contract &amp; Payment</div>
+            <div class="step-card-subtitle">Choose your contract term and preferred payment method. Read our terms below.</div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-8);">
+              <label class="form-label" style="margin-bottom:var(--sp-4);">Contract Term</label>
+              <div class="radio-card-group" style="grid-template-columns: repeat(3, 1fr);">
+                <label class="radio-card selected">
+                  <input type="radio" name="contract_term" value="monthly" checked />
+                  <div class="radio-card-icon"><i class="fa-solid fa-calendar"></i></div>
+                  <div class="radio-card-label">Monthly</div>
+                  <div class="radio-card-sub">Cancel with 7 days notice</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="contract_term" value="6month" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                  <div class="radio-card-label">6 Months</div>
+                  <div class="radio-card-sub">Slight discount</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="contract_term" value="annual" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                  <div class="radio-card-label">Annual</div>
+                  <div class="radio-card-sub">Best value</div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom:var(--sp-8);">
+              <label class="form-label" style="margin-bottom:var(--sp-4);">Payment Method</label>
+              <div class="radio-card-group" style="grid-template-columns: repeat(3, 1fr);">
+                <label class="radio-card selected">
+                  <input type="radio" name="payment_method" value="debit_order" checked />
+                  <div class="radio-card-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+                  <div class="radio-card-label">Debit Order</div>
+                  <div class="radio-card-sub">Auto-deducted monthly</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="payment_method" value="eft" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-building-columns"></i></div>
+                  <div class="radio-card-label">EFT</div>
+                  <div class="radio-card-sub">Manual bank transfer</div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="payment_method" value="cash" />
+                  <div class="radio-card-icon"><i class="fa-solid fa-coins"></i></div>
+                  <div class="radio-card-label">Cash</div>
+                  <div class="radio-card-sub">Collected on service day</div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Terms & Conditions -->
+            <div class="form-group">
+              <label class="form-label" style="margin-bottom:var(--sp-3);">Terms &amp; Conditions <span class="req">*</span></label>
+              <div class="tc-scroll-box" id="tcBox">
+                <p class="tc-title">1. Service Agreement</p>
+                <p>By registering with EcoBin Hygiene ("EcoBin"), you agree to these Terms and Conditions. EcoBin agrees to provide wheelie bin cleaning, sanitising and deodorising services as described in your selected service plan.</p>
+                <p class="tc-title">2. Pricing</p>
+                <p>The standard residential rate is R35 per bin per clean. Estate, commercial and bulk rates are quoted separately. All prices include cleaning, sanitising, deodorising, and a bin liner. EcoBin reserves the right to adjust pricing with 30 days written notice.</p>
+                <p class="tc-title">3. Payment</p>
+                <p>Payment is due monthly in advance. Clients on debit order will be debited on the 1st or 25th of each month. EFT payments must be received prior to the service month. Late payments may result in service suspension.</p>
+                <p class="tc-title">4. Cancellation</p>
+                <p>Monthly clients may cancel with 7 calendar days written notice via WhatsApp or email. 6-month and annual contracts are subject to a cancellation fee equal to one month's service value. No penalty applies at natural contract end.</p>
+                <p class="tc-title">5. Client Obligations</p>
+                <p>The client must ensure bins are placed at the kerb / access point by 07:00 on the scheduled service day. EcoBin cannot be held responsible for bins not cleaned if inaccessible. The client must ensure safe access to the property for service personnel.</p>
+                <p class="tc-title">6. Liability</p>
+                <p>EcoBin will take all reasonable care with client property. However, EcoBin is not liable for pre-existing bin damage. Any damage caused by EcoBin personnel must be reported within 24 hours of the service date.</p>
+                <p class="tc-title">7. Privacy</p>
+                <p>Client personal information is collected solely for the purpose of providing the service and will not be shared with third parties. EcoBin complies with the Protection of Personal Information Act (POPIA).</p>
+                <p class="tc-title">8. Disputes</p>
+                <p>Any service disputes should be directed to info@ecobinhygiene.co.za within 48 hours of the service date. EcoBin will endeavour to resolve all complaints within 5 business days.</p>
+                <p style="margin-top:var(--sp-4); font-style:italic; color:var(--c-text-light);">Scroll to the bottom to accept these terms.</p>
+              </div>
+
+              <div style="margin-top:var(--sp-4);">
+                <label class="check-item">
+                  <input type="checkbox" id="agreeTerms" name="agree_terms" required disabled />
+                  <span class="check-box"></span>
+                  <span class="check-label">I have read and agree to the EcoBin Hygiene Terms &amp; Conditions <span class="req">*</span></span>
+                </label>
+                <span class="form-hint" style="margin-top:var(--sp-2);">Scroll the terms above to enable this checkbox.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <div class="step-nav-left">
+              <button type="button" class="btn btn-outline" data-prev>
+                <i class="fa-solid fa-arrow-left"></i> Back
+              </button>
+              <span style="font-size:var(--fs-sm); color:var(--c-text-light);">Step 5 of 6</span>
+            </div>
+            <div class="step-nav-right">
+              <button type="button" class="btn btn-primary btn-lg" data-next>
+                Continue <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══════════════════════════════════════
+             STEP 6 — CONFIRM & SIGN
+             ══════════════════════════════════════ -->
+        <div class="form-step" id="step-6">
+          <div class="step-card">
+            <div class="step-card-title">Confirm &amp; Sign</div>
+            <div class="step-card-subtitle">Review your registration and add your digital signature to submit.</div>
+
+            <!-- Summary box -->
+            <div style="background:var(--c-sage); border:1px solid var(--c-grey-100); border-radius:var(--r-xl); padding:var(--sp-6); margin-bottom:var(--sp-8);">
+              <div style="font-weight:700; font-size:var(--fs-sm); color:var(--c-text); margin-bottom:var(--sp-4);">Registration Summary</div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-2); font-size:var(--fs-sm);">
+                <div style="color:var(--c-text-light);">Service</div>
+                <div style="color:var(--c-text); font-weight:600;">Wheelie Bin Cleaning</div>
+                <div style="color:var(--c-text-light);">Price</div>
+                <div style="color:var(--c-primary); font-weight:700;">R35 per bin / per week</div>
+                <div style="color:var(--c-text-light);">Includes</div>
+                <div style="color:var(--c-text);">Clean, sanitise, deodorise &amp; liner</div>
+                <div style="color:var(--c-text-light);">Contract</div>
+                <div style="color:var(--c-text);">No lock-in — cancel anytime</div>
+              </div>
+            </div>
+
+            <!-- Signature -->
+            <div class="form-group" style="margin-bottom:var(--sp-6);">
+              <label class="form-label" style="margin-bottom:var(--sp-3);">Digital Signature <span class="req">*</span></label>
+              <p style="font-size:var(--fs-sm); color:var(--c-text-light); margin-bottom:var(--sp-4);">Sign below with your mouse or finger to confirm you have read and agreed to all terms.</p>
+              <div class="sig-pad-container">
+                <div class="sig-pad-hint">Sign here</div>
+                <canvas id="signaturePad" width="700" height="160"></canvas>
+                <div class="sig-pad-toolbar">
+                  <button type="button" class="sig-pad-btn" id="clearSig">
+                    <i class="fa-solid fa-rotate-left"></i> Clear
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Final declaration -->
+            <div style="background:var(--c-gold-pale); border:1.5px solid var(--c-gold-border); border-radius:var(--r-lg); padding:var(--sp-5); font-size:var(--fs-sm); color:var(--c-text-mid);">
+              <i class="fa-solid fa-circle-info" style="color:var(--c-gold); margin-right:var(--sp-2);"></i>
+              By submitting this form you confirm all information is accurate, you have read the Terms &amp; Conditions, and you authorise EcoBin Hygiene to provide the selected services at the address provided.
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <div class="step-nav-left">
+              <button type="button" class="btn btn-outline" data-prev>
+                <i class="fa-solid fa-arrow-left"></i> Back
+              </button>
+              <span style="font-size:var(--fs-sm); color:var(--c-text-light);">Step 6 of 6</span>
+            </div>
+            <div class="step-nav-right">
+              <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                <span class="submit-text"><i class="fa-solid fa-check"></i> Submit Registration</span>
+                <div class="btn-loader" style="display:none; align-items:center; gap:var(--sp-2);">
+                  <div class="spinner"></div><span>Submitting…</span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </form>
+    </div><!-- /form-wrapper -->
+  </div><!-- /register-wrap -->
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-logo-area">
+        <div class="footer-logo">
+          <img src="images/logo.png" alt="EcoBin Hygiene" onerror="this.style.display='none'" />
+          <div>
+            <div class="footer-logo-name">EcoBin</div>
+            <div class="footer-logo-sub">Hygiene</div>
+          </div>
+        </div>
+        <p class="footer-desc">Professional wheelie bin cleaning, sanitising and hygiene services across South Africa.</p>
+        <div class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/27795159047" target="_blank" rel="noopener">079 515 9047</a></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><a href="tel:+27795159047">+27 79 515 9047</a></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><a href="mailto:info@ecobinhygiene.co.za">info@ecobinhygiene.co.za</a></div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="services.html#residential" class="footer-link">Residential Cleaning</a>
+          <a href="services.html#estate"      class="footer-link">Estate &amp; Complex</a>
+          <a href="services.html#commercial"  class="footer-link">Commercial Sites</a>
+          <a href="services.html#deep"        class="footer-link">Deep Sanitising</a>
+          <a href="services.html#pest"        class="footer-link">Pest &amp; Bacteria Control</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="index.html"    class="footer-link">Home</a>
+          <a href="about.html"    class="footer-link">Why EcoBin</a>
+          <a href="contact.html"  class="footer-link">Contact Us</a>
+          <a href="register.html" class="footer-link">Register as Client</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+        <a href="https://wa.me/27795159047" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Now
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 EcoBin Hygiene. All rights reserved.</span>
+      <div class="footer-badge"><i class="fa-solid fa-leaf"></i> Eco-Responsible Service</div>
+      <span>ecobinhygiene.co.za</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/27795159047?text=Hello%2C%20I%27d%20like%20to%20register%20as%20a%20new%20EcoBin%20client."
+   class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="whatsapp-float-text">Chat on WhatsApp</span>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

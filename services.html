@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | EcoBin Hygiene — Wheelie Bin Cleaning South Africa</title>
+  <meta name="description" content="EcoBin Hygiene offers residential bin cleaning, estate block plans, commercial SLAs, deep sanitising, and pest & bacteria control. R35 per bin per week." />
+  <link rel="canonical" href="https://www.ecobinhygiene.co.za/services.html" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <style>
+    .services-nav { background:var(--c-white); border-bottom:1px solid var(--c-grey-100); position:sticky; top:var(--nav-h); z-index:100; box-shadow:var(--shadow-sm); }
+    .services-nav-inner { display:flex; gap:0; overflow-x:auto; scrollbar-width:none; max-width:var(--max-w); margin-inline:auto; padding-inline:var(--sp-8); }
+    .services-nav-inner::-webkit-scrollbar { display:none; }
+    .services-nav-link { display:flex; align-items:center; gap:var(--sp-2); padding:var(--sp-4) var(--sp-5); font-size:var(--fs-sm); font-weight:500; color:var(--c-text-light); white-space:nowrap; border-bottom:2px solid transparent; transition:all var(--t-fast); flex-shrink:0; }
+    .services-nav-link:hover { color:var(--c-primary); border-bottom-color:var(--c-light); }
+    .services-nav-link.active { color:var(--c-primary); border-bottom-color:var(--c-primary); font-weight:600; }
+
+    .service-block { padding-block:var(--sp-20); border-bottom:1px solid var(--c-grey-100); }
+    .service-block:last-child { border-bottom:none; }
+    .service-block:nth-child(even) { background:var(--c-off-white); }
+    .service-block-layout { display:grid; grid-template-columns:1fr 1.6fr; gap:var(--sp-16); align-items:start; }
+    .service-block-layout.reverse { grid-template-columns:1.6fr 1fr; }
+    .service-block-layout.reverse .service-block-visual { order:2; }
+    .service-block-layout.reverse .service-block-content { order:1; }
+    .service-block-visual { border-radius:var(--r-2xl); overflow:hidden; aspect-ratio:4/3.2; background:linear-gradient(135deg,var(--c-primary) 0%,var(--c-forest) 100%); display:flex; align-items:center; justify-content:center; position:relative; }
+    .service-block-visual-icon { font-size:90px; filter:drop-shadow(0 0 24px rgba(255,255,255,0.1)); }
+    .service-block-visual::after { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at center,rgba(52,176,106,0.1) 0%,transparent 70%); }
+    .includes-grid { display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-2); margin-top:var(--sp-6); }
+    .benefit-pills { display:flex; flex-wrap:wrap; gap:var(--sp-2); margin-top:var(--sp-5); }
+    .benefit-pill { display:inline-flex; align-items:center; gap:var(--sp-2); padding:var(--sp-2) var(--sp-4); background:var(--c-mint); border-radius:var(--r-md); font-size:var(--fs-xs); font-weight:600; color:var(--c-primary); border:1px solid var(--c-light); }
+
+    /* Pricing highlight */
+    .price-highlight {
+      display:inline-flex; align-items:center; gap:var(--sp-4);
+      background:var(--c-gold-pale); border:1px solid rgba(232,160,32,0.25);
+      border-radius:var(--r-lg); padding:var(--sp-4) var(--sp-6); margin-top:var(--sp-5);
+    }
+    .price-highlight-amount { font-family:var(--font-display); font-size:var(--fs-3xl); font-weight:700; color:var(--c-primary); line-height:1; }
+    .price-highlight-label { font-size:var(--fs-sm); color:var(--c-text-mid); }
+    .price-highlight-incl { font-size:var(--fs-xs); color:var(--c-mid); font-weight:600; }
+
+    @media (max-width:1024px) { .service-block-layout, .service-block-layout.reverse { grid-template-columns:1fr; } .service-block-layout.reverse .service-block-visual { order:0; } .service-block-layout.reverse .service-block-content { order:0; } }
+  </style>
+</head>
+<body>
+
+  <nav class="nav transparent" id="mainNav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="EcoBin Hygiene Home"><img src="images/logo.png" alt="EcoBin Hygiene Logo" onerror="this.style.display='none'" /><div class="nav-logo-text"><span class="nav-logo-name">EcoBin</span><span class="nav-logo-sub">Hygiene</span></div></a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="about.html"    class="nav-link">Why EcoBin</a>
+        <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+        <a href="contact.html"  class="nav-link">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Book a Clean</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="mobileNav">
+    <a href="index.html"    class="nav-link">Home</a>
+    <a href="services.html" class="nav-link active">Services</a>
+    <a href="about.html"    class="nav-link">Why EcoBin</a>
+    <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+    <a href="contact.html"  class="nav-link">Contact</a>
+    <a href="contact.html"  class="btn btn-primary">Book a Clean</a>
+  </div>
+
+  <main>
+
+    <section class="services-hero" aria-label="Services page banner">
+      <div class="container">
+        <div class="section-label dark" style="animation: slideInLeft 0.7s var(--ease-out) 0.1s both;">What We Offer</div>
+        <h1 style="margin-bottom:var(--sp-4); animation: slideInLeft 0.7s var(--ease-out) 0.2s both;">Bin Hygiene Solutions for <em>Every Environment</em></h1>
+        <p class="lead" style="max-width:58ch; animation: slideInLeft 0.7s var(--ease-out) 0.3s both;">From individual households to large commercial complexes — EcoBin Hygiene delivers professional, eco-friendly bin cleaning services tailored to your specific needs and schedule.</p>
+      </div>
+    </section>
+
+    <!-- STICKY SERVICES NAV -->
+    <nav class="services-sticky-nav" aria-label="Services navigation">
+      <div class="services-sticky-nav-inner">
+        <a href="#residential"    class="service-nav-link active"><i class="fa-solid fa-house"></i> Residential</a>
+        <a href="#estate"         class="service-nav-link"><i class="fa-solid fa-building"></i> Estate &amp; Complex</a>
+        <a href="#commercial"     class="service-nav-link"><i class="fa-solid fa-warehouse"></i> Commercial</a>
+        <a href="#deep-sanitising" class="service-nav-link"><i class="fa-solid fa-spray-can-sparkles"></i> Deep Sanitising</a>
+        <a href="#pest-bacteria"  class="service-nav-link"><i class="fa-solid fa-shield-virus"></i> Pest &amp; Bacteria</a>
+      </div>
+    </nav>
+
+    <div class="services-page">
+
+      <!-- 1. RESIDENTIAL -->
+      <section id="residential" class="service-block" aria-labelledby="residential-heading">
+        <div class="container">
+          <div class="service-block-layout reveal">
+            <div class="service-block-visual"><div class="service-block-visual-icon">🏠</div></div>
+            <div class="service-block-content">
+              <div class="service-detail-badges">
+                <span class="badge badge-green">Residential</span>
+                <span class="badge badge-gold">R35 / bin / week</span>
+                <span class="badge badge-green">Bin Liners Included</span>
+              </div>
+              <span class="section-label green">01 — Residential Cleaning</span>
+              <h2 id="residential-heading">Curbside Bin Cleaning for Your Home</h2>
+              <div class="divider"></div>
+              <p class="lead">The easiest way to keep your wheelie bin hygienic, odour-free, and pest-free — week after week — with no effort on your part.</p>
+              <p class="mt-4">Our residential service is designed around your bin collection schedule. Simply leave your bin at the kerb on your service day and our team handles the rest — collecting, deep-cleaning, sanitising, deodorising, fitting a fresh liner, and returning it before end of day.</p>
+              <p class="mt-4">All detergents are family-safe, pet-friendly, and biodegradable. No harsh chemicals. No mess. Just a clean, fresh bin every week.</p>
+              <div class="price-highlight mt-6">
+                <div class="price-highlight-amount">R35</div>
+                <div><div class="price-highlight-label">per bin / per week</div><div class="price-highlight-incl">✓ Bin liner included</div></div>
+              </div>
+              <div class="includes-grid mt-6">
+                <div class="service-include-item">Curbside collection</div>
+                <div class="service-include-item">High-pressure interior &amp; exterior wash</div>
+                <div class="service-include-item">Antibacterial sanitising rinse</div>
+                <div class="service-include-item">Odour neutralising treatment</div>
+                <div class="service-include-item">Fresh bin liner fitted</div>
+                <div class="service-include-item">Same / next-day return</div>
+              </div>
+              <div class="benefit-pills">
+                <span class="benefit-pill">🌿 Eco &amp; pet-safe</span>
+                <span class="benefit-pill">📅 Weekly scheduling</span>
+                <span class="benefit-pill">⚡ Fast turnaround</span>
+              </div>
+              <a href="contact.html" class="btn btn-secondary mt-8">Book Residential Clean</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ESTATE & COMPLEX -->
+      <section id="estate" class="service-block" aria-labelledby="estate-heading">
+        <div class="container">
+          <div class="service-block-layout reverse reveal">
+            <div class="service-block-content">
+              <div class="service-detail-badges">
+                <span class="badge badge-green">Estates</span>
+                <span class="badge badge-green">Complexes</span>
+                <span class="badge badge-gold">Block Plans</span>
+              </div>
+              <span class="section-label green">02 — Estate &amp; Complex</span>
+              <h2 id="estate-heading">Block Plans for Shared Bin Areas</h2>
+              <div class="divider"></div>
+              <p class="lead">Designed for residential estates, gated communities, and apartment complexes — our block plan service keeps shared bin areas clean, hygienic, and odour-free for all residents.</p>
+              <p class="mt-4">We work directly with body corporates, estate managers, and trustees to create a service schedule that fits the community's needs. Our block-rate pricing makes it cost-effective when multiple units are serviced in a single visit, and we provide regular reporting for management records.</p>
+              <div class="includes-grid mt-6">
+                <div class="service-include-item">Block pricing for estates</div>
+                <div class="service-include-item">Shared bin area servicing</div>
+                <div class="service-include-item">Scheduled weekly visits</div>
+                <div class="service-include-item">Body corporate reporting</div>
+                <div class="service-include-item">Trustee communication</div>
+                <div class="service-include-item">Flexible plan options</div>
+              </div>
+              <div class="benefit-pills">
+                <span class="benefit-pill">🏘️ Community-focused</span>
+                <span class="benefit-pill">📋 Reporting included</span>
+                <span class="benefit-pill">💰 Block rate savings</span>
+              </div>
+              <a href="contact.html" class="btn btn-secondary mt-8">Get Estate Quote</a>
+            </div>
+            <div class="service-block-visual" style="background:linear-gradient(135deg,#1a3d26,#0e2318);"><div class="service-block-visual-icon">🏢</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. COMMERCIAL -->
+      <section id="commercial" class="service-block" aria-labelledby="commercial-heading">
+        <div class="container">
+          <div class="service-block-layout reveal">
+            <div class="service-block-visual" style="background:linear-gradient(135deg,#1e4030,#0e2318);"><div class="service-block-visual-icon">🏬</div></div>
+            <div class="service-block-content">
+              <div class="service-detail-badges">
+                <span class="badge badge-green">Offices</span>
+                <span class="badge badge-green">Retail</span>
+                <span class="badge badge-green">Hospitality</span>
+                <span class="badge badge-green">Industrial</span>
+              </div>
+              <span class="section-label green">03 — Commercial Sites</span>
+              <h2 id="commercial-heading">Flexible SLAs for Business Premises</h2>
+              <div class="divider"></div>
+              <p class="lead">Offices, retail centres, restaurants, hotels, logistics parks, and industrial sites — we deliver professional bin hygiene at scale with service level agreements designed around your operational needs.</p>
+              <p class="mt-4">Commercial environments generate more waste, attract more pests, and face stricter health compliance requirements. EcoBin's commercial service is built to meet those standards — with reliable scheduling, multi-bin management, and documentation for compliance records.</p>
+              <div class="includes-grid mt-6">
+                <div class="service-include-item">Flexible SLA options</div>
+                <div class="service-include-item">Multi-bin site management</div>
+                <div class="service-include-item">Health compliance support</div>
+                <div class="service-include-item">After-hours scheduling</div>
+                <div class="service-include-item">Service documentation</div>
+                <div class="service-include-item">Custom frequency plans</div>
+              </div>
+              <div class="benefit-pills">
+                <span class="benefit-pill">🏭 All business types</span>
+                <span class="benefit-pill">📄 SLA agreements</span>
+                <span class="benefit-pill">✅ Compliance-ready</span>
+              </div>
+              <a href="contact.html" class="btn btn-secondary mt-8">Request Commercial Quote</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. DEEP SANITISING -->
+      <section id="deep-sanitising" class="service-block" aria-labelledby="deep-heading">
+        <div class="container">
+          <div class="service-block-layout reverse reveal">
+            <div class="service-block-content">
+              <div class="service-detail-badges">
+                <span class="badge badge-green">Residential</span>
+                <span class="badge badge-green">Commercial</span>
+                <span class="badge badge-gold">Intensive Treatment</span>
+              </div>
+              <span class="section-label green">04 — Deep Sanitising</span>
+              <h2 id="deep-heading">High-Pressure Wash &amp; Antibacterial Rinse</h2>
+              <div class="divider"></div>
+              <p class="lead">For bins that need more than a standard weekly clean — our deep sanitising treatment applies maximum pressure, maximum antibacterial treatment, and a full odour-neutralising finish.</p>
+              <p class="mt-4">Deep sanitising is ideal as a one-off treatment to restore heavily soiled or neglected bins, or as a periodic upgrade to your regular weekly service. We use high-pressure equipment, a concentrated antibacterial rinse, and a professional deodorising finish for results you can see and smell.</p>
+              <div class="includes-grid mt-6">
+                <div class="service-include-item">High-pressure exterior &amp; interior wash</div>
+                <div class="service-include-item">Concentrated antibacterial rinse</div>
+                <div class="service-include-item">Full odour neutralisation</div>
+                <div class="service-include-item">Maggot &amp; larvae removal</div>
+                <div class="service-include-item">Bin liner fitted on return</div>
+                <div class="service-include-item">Same / next-day service</div>
+              </div>
+              <div class="benefit-pills">
+                <span class="benefit-pill">💪 Maximum clean</span>
+                <span class="benefit-pill">🦠 Bacteria eliminated</span>
+                <span class="benefit-pill">👃 Odour-free result</span>
+              </div>
+              <a href="contact.html" class="btn btn-secondary mt-8">Book Deep Sanitising</a>
+            </div>
+            <div class="service-block-visual" style="background:linear-gradient(135deg,#0a2c1e,#061510);"><div class="service-block-visual-icon">🧼</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PEST & BACTERIA CONTROL -->
+      <section id="pest-bacteria" class="service-block" aria-labelledby="pest-heading">
+        <div class="container">
+          <div class="service-block-layout reveal">
+            <div class="service-block-visual" style="background:linear-gradient(135deg,#1e2c1a,#0e1a0a);"><div class="service-block-visual-icon">🦠</div></div>
+            <div class="service-block-content">
+              <div class="service-detail-badges">
+                <span class="badge badge-green">Residential</span>
+                <span class="badge badge-green">Commercial</span>
+                <span class="badge badge-gold">Eco-Responsible</span>
+              </div>
+              <span class="section-label green">05 — Pest &amp; Bacteria Control</span>
+              <h2 id="pest-heading">Germ Elimination &amp; Pest Deterrence</h2>
+              <div class="divider"></div>
+              <p class="lead">A dirty bin is one of the primary attractants for flies, rodents, cockroaches and other pests. Our targeted treatment eliminates the bacteria they feed on and deters infestations at source.</p>
+              <p class="mt-4">As part of every clean, we apply an antibacterial treatment that kills harmful microorganisms including E. coli, salmonella, and fly larvae. For clients with more persistent pest challenges, we offer targeted add-on treatments to provide an additional layer of pest deterrence around the bin area.</p>
+              <div class="includes-grid mt-6">
+                <div class="service-include-item">Antibacterial treatment application</div>
+                <div class="service-include-item">Fly larvae &amp; egg elimination</div>
+                <div class="service-include-item">Rodent deterrent treatment</div>
+                <div class="service-include-item">Cockroach deterrence</div>
+                <div class="service-include-item">Eco-approved formulations</div>
+                <div class="service-include-item">Periodic &amp; weekly options</div>
+              </div>
+              <div class="benefit-pills">
+                <span class="benefit-pill">🦟 Fly deterrence</span>
+                <span class="benefit-pill">🐀 Rodent deterrence</span>
+                <span class="benefit-pill">🌿 Eco-approved</span>
+              </div>
+              <a href="contact.html" class="btn btn-secondary mt-8">Enquire About Pest Control</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- CTA -->
+    <section class="section-sm cta-banner" aria-label="Services call to action">
+      <div class="container">
+        <div class="cta-banner-inner">
+          <div>
+            <span class="section-label gold">Simple Pricing</span>
+            <h2>R35 Per Bin. Per Week. That's It.</h2>
+            <p>No contracts to start. No hidden fees. Just a reliably clean bin with a fresh liner — every week. Contact us to set up your service today.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="contact.html"  class="btn btn-primary btn-lg"><i class="fa-solid fa-calendar-check"></i> Book a Clean</a>
+            <a href="https://wa.me/27795159047?text=Hello%2C%20I'd%20like%20to%20book%20a%20bin%20clean." class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-area">
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="EcoBin Hygiene" onerror="this.style.display='none'" />
+            <div><div class="footer-logo-name">EcoBin</div><div class="footer-logo-sub">Hygiene</div></div>
+          </div>
+          <p class="footer-desc">Professional wheelie bin cleaning, sanitising and hygiene services across South Africa.</p>
+          <div class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/27795159047" target="_blank" rel="noopener">079 515 9047</a></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><a href="tel:+27795159047">+27 79 515 9047</a></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><a href="mailto:info@ecobinhygiene.co.za">info@ecobinhygiene.co.za</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Services</div>
+          <div class="footer-links">
+            <a href="#residential"    class="footer-link">Residential Cleaning</a>
+            <a href="#estate"         class="footer-link">Estate &amp; Complex</a>
+            <a href="#commercial"     class="footer-link">Commercial Sites</a>
+            <a href="#deep-sanitising" class="footer-link">Deep Sanitising</a>
+            <a href="#pest-bacteria"  class="footer-link">Pest &amp; Bacteria Control</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <div class="footer-links">
+            <a href="index.html"    class="footer-link">Home</a>
+            <a href="about.html"    class="footer-link">Why EcoBin</a>
+            <a href="contact.html"  class="footer-link">Contact Us</a>
+            <a href="register.html" class="footer-link">Register as Client</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Get in Touch</div>
+          <a href="https://wa.me/27795159047" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Now
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 EcoBin Hygiene. All rights reserved.</span>
+        <div class="footer-badge"><i class="fa-solid fa-leaf"></i> Eco-Responsible Service</div>
+        <span>ecobinhygiene.co.za</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/27795159047?text=Hello%2C%20I'd%20like%20to%20book%20a%20bin%20clean%20with%20EcoBin%20Hygiene."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float-text">Chat on WhatsApp</span>
+    <span class="whatsapp-pulse" aria-hidden="true"></span>
+  </a>
+  <script src="js/main.js"></script>
+  <script>
+    const serviceSections = document.querySelectorAll('.service-block[id]');
+    const serviceNavLinks = document.querySelectorAll('.services-nav-link');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          serviceNavLinks.forEach(l => l.classList.remove('active'));
+          const active = document.querySelector(`.services-nav-link[href="#${e.target.id}"]`);
+          if (active) { active.classList.add('active'); active.scrollIntoView({ behavior:'smooth', block:'nearest', inline:'center' }); }
+        }
+      });
+    }, { rootMargin:'-40% 0px -40% 0px' });
+    serviceSections.forEach(s => obs.observe(s));
+  </script>
+</body>
+</html>
